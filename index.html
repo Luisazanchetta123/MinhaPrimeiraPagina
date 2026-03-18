@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> <!-- define que as informações são em português -->
+    <head> <!-- cabealho do site -->
+        <title> Meu Primeiro Site </title>
+    </head>
+    <style> 
+        body{
+            background-color:rgb(168, 234, 235);
+            background-image: url(fab2.png);
+            background-size: 5cm;
+            margin: 3cm;
+        }
+
+        h1{
+            font-size: 2cm;
+            font-style: normal;
+            font-family:Verdana, Tahoma, sans-serif;
+            color: darkslategrey;
+            text-align: center;
+        }
+
+        h2{
+            font-size: 1cm;
+            font-style: normal;
+            font-family:Verdana, Tahoma, sans-serif;
+            color: rgb(64, 140, 216);
+            text-align:left
+        }
+
+
+        li{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: justify;
+        }
+
+        p{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: justify;
+        }
+
+        figcaption{
+            text-align:center
+        }
+
+        .imagem_centro{
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        table, th, td{
+            border: 1px solid blue;
+            border-collapse: collapse;
+        }
+
+        th, td{
+            padding: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        } 
+
+        summary{
+            font-size: 1cm;
+            font-style: normal;
+            font-family:Verdana, Tahoma, sans-serif;
+            color: rgb(64, 140, 216);
+            text-align:left
+        }
+
+    </style>
+    <body> <!-- corpo da página -->
+        <h1> Instrutora Maker - Fablearn </h1>
+        <p> Esta página web apresenta um pouco sobre minha atividade profissional. 
+        Sou instrutora de educação na Escola SESI e responsável pelo laboratório maker da escola, conhecido como FabLearn. 
+        Nesse espaço, auxilio alunos e professores no desenvolvimento de atividades práticas e projetos mão na massa, 
+        especialmente relacionados à robótica. Além disso, também atuo como técnica de uma equipe de robótica da modalidade FTC, 
+        que utiliza o FabLearn como local de desenvolvimento e construção de robôs para competições!</p>
+        
+        <figure> 
+            <img class="imagem_centro" src="sala.png" alt="Sala FabLearn" style="width: 50%;" > 
+            <figcaption> Figura 1: Sala de aula Maker, denominada FabLearn</figcaption>
+        </figure>
+
+        <hr>
+
+        <details>
+            <summary> Sumário </summary>
+            <ol>
+                <li value="01"> <a href="#Sobre o Trabalho"> Sobre o trabalho </a> </li>
+                <li> <a href="#Sobre o Espaço"> Sobre o espaço </a> </li>
+                <li> <a href="#Materiais Utilizados no Espaço"> Materiais do espaço </a> </li>
+                <li> <a href="#Uso das Tecnologias"> Tabela de uso das tecnologias</a> </li>
+            </ol>
+        </details>
+
+        <hr>
+
+        <section>
+            <a name="Sobre o Trabalho">
+            <h2> Sobre o trabalho </h2>
+            <p> No laboratório FabLearn, os professores podem agendar o espaço para levar suas turmas e desenvolver projetos 
+                relacionados às disciplinas ou a atividades interdisciplinares. Nesse ambiente, os estudantes têm a oportunidade 
+                de trabalhar de forma prática, desenvolvendo soluções e protótipos por meio de uma abordagem mão na massa.</p>
+            
+            <p> Durante essas atividades, atuo auxiliando alunos e professores no desenvolvimento dos projetos, oferecendo suporte 
+                na utilização das tecnologias e ferramentas disponíveis no laboratório. Entre elas estão softwares de modelagem CAD, 
+                máquinas de corte a laser, impressoras 3D e diversas ferramentas utilizadas em processos de prototipagem.</p>
+            
+            <p> Além disso, também auxilio na criação de projetos que envolvem robótica e eletrônica educacional, utilizando kits 
+                específicos que permitem aos estudantes explorar conceitos de programação, sensores e automação de forma prática e 
+                aplicada.</p>
+        <figure> 
+            <img class="imagem_centro" src="projeto.jpeg" alt="Projeto Iterdiciplinar" style="width: 30%;" > 
+            <figcaption> Figura 3: Maquete de projeto Interdisciplinar confeccionado no Fablearn</figcaption>
+        </figure>
+
+        </section>
+
+        <hr>
+
+        <section>
+            <a name="Sobre o Espaço">
+            <h2> Sobre o espaço</h2>
+            <p> O FabLearn é um espaço educacional voltado para a aprendizagem prática, baseado na cultura maker e no desenvolvimento 
+                de projetos mão na massa. Nesse ambiente, estudantes têm a oportunidade de explorar diferentes tecnologias, criar 
+                protótipos, experimentar ideias e desenvolver soluções para problemas reais, integrando conhecimentos de diversas áreas. </p>
+            
+            <p> O laboratório maker da escola segue essa proposta, oferecendo recursos e ferramentas que incentivam a criatividade, 
+                a colaboração e o pensamento crítico durante o processo de aprendizagem. Para conhecer mais sobre a iniciativa e sua 
+                proposta educacional, acesse o site oficial.</p>
+            <a href="https://fablearn.org"> Clique aqui para acessar o site oficial! </a>
+        </section>
+
+         <hr>
+
+        <section>
+            <a name="Materiais Utilizados no Espaço">
+            <h2> Materiais utilizados no espaço </h2>
+            <p> No laboratório, os alunos têm acesso a diferentes ferramentas e tecnologias que possibilitam o desenvolvimento de 
+                projetos práticos e a construção de protótipos. Esses recursos permitem explorar conceitos de diversas áreas, como 
+                ciência, tecnologia, engenharia e matemática, por meio de atividades mão na massa. A seguir estão alguns dos principais 
+                materiais e equipamentos utilizados no espaço: </p>
+            <ul>
+                <li> Ferramentas gerais de prototipagem (alicates, chaves de fenda, estiletes, réguas, entre outros) </li>
+                <li> Máquinas de corte e gravação, como a máquina de corte a laser </li>
+                <li> Máquinas de impressão, como impressoras 3D utilizadas para a fabricação de peças e protótipos </li>
+                <li> Kits de robótica educacional, como os kits da LEGO </li>
+                <li> Placas de robótica educacional, como a GogoBoard, utilizadas para desenvolver projetos com sensores, motores e programação.</li>
+            </ul>
+            <a href="https://gogoboard.org"> GogoBoard - Turn Imagination into practice </a>
+        </section>
+
+        <hr>
+
+        <section>
+            <a name="Uso das Tecnologias">
+            <h2> Uso das tecnologias </h2>
+            <p> A tabela a seguir apresenta alguns dos principais usos e possibilidades dos materias utilizados no espaço: </p>
+
+            <table>
+                <tr> 
+                    <th> Equipamento </th>
+                    <th> Utilização </th>
+                    <th> Exemplo de Atividade </th>
+                </tr>
+
+                <tr>
+                    <td> Impressora 3D </td>
+                    <td> Fabricar peças e protótipos a partir de um modelo digital, os quais são criados em sooftwares de modelagem </td>
+                    <td> Produção de peças para robôs, suporte, engrenagens ou estruturas em geral </td>
+                </tr>
+
+                <tr>
+                    <td> Máquina de Corte e Gravação a Laser </td>
+                    <td> Equipamento utilizado para cortar ou gravar materiais como MDF, papelão, acrílico e outros materiais utilizados em projetos </td>
+                    <td> Construção de caixas, peças estruturais para robôs, placas ou componentes utilizados em protótipos físicos, como itens para maquetes </td>
+                </tr>
+
+                <tr>
+                    <td> Ferramentas de prototipagem/Ferramentas gerais </td>
+                    <td> Conjunto de ferramentas manuais utilizadas para montagem, ajustes e construção de protótipos </td>
+                    <td> Montagem de estruturas, ajustes em peças e montagem de mecanismos simples </td>
+                </tr>
+
+                <tr>
+                    <td> Kits de robótica LEGO </td>
+                    <td> Kits educacionais utilizados para introduzir conceitos de robótica e programação </td>
+                    <td> Montagem e programação de robôs capazes de realizar diferentes tarefas </td>
+                </tr>
+
+                <tr>
+                    <td> GogoBoard </td>
+                    <td> Placa de robótica educacional que permite controlar sensores, motores e outros dispositivos eletrônicos </td>
+                    <td> Desenvolvimento de projetos de automação e experimentos utilizando sensores e atuadores </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <footer> <!-- rodapé -->
+            <p> Author: Luísa Bergamin Zanchetta  -  Data de Criação: 13/03/2026</p>
+        </footer>
+    </body> 
+</html>
+
